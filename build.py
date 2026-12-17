@@ -377,7 +377,7 @@ def convert(name, src):
     lang = 'de' if de else 'en'
     title = re.search(r'<title>(.*?)</title>', src).group(1)
     if name.startswith('V4'):
-        title = 'Markus Rozkalns — ' + ('KI-beschleunigter UX/UI Designer' if de else 'AI-accelerated UX/UI designer')
+        title = 'Markus Rozkalns — ' + ('KI-beschleunigter Product Designer' if de else 'AI-accelerated product designer')
     helmet = re.search(r'<helmet>([\s\S]*?)</helmet>', src).group(1).strip()
     # self-hosted fonts instead of Google Fonts (no third-party requests)
     fp = '../' * me.count('/')
