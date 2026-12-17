@@ -1,6 +1,6 @@
 # rozkalns.design
 
-Portfolio site of Markus Rozkalns, UX/UI designer.
+Portfolio site of Markus Rozkalns, product designer.
 
 - `src/` — page sources (`*.dc.html`, designed on the Claude Design canvas), images, videos, fonts, files
 - `build.py` — turns `src/` into a static site: `python3 build.py` writes `dist/`, `python3 build.py --preview` writes a file-friendly `preview/`
